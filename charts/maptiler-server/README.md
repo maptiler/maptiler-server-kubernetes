@@ -142,6 +142,10 @@ helm install maptiler-server-app -f values.yaml maptiler/maptiler-server
 
 ## ChangeLog
 
+### 1.4.1
+
+- MapTiler Server release 4.9.1
+
 ### 1.4.0
 
 - MapTiler Server release 4.9.0
